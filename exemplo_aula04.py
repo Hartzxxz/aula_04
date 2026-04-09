@@ -70,12 +70,9 @@ if nota >= 7:
         print('aluno aprovado por Nota e frequencia')
     else:
         print('Reprovado por frequencia baixa')
-        
-    
-
 else:
      print('Reprovado por falta de nota. ') 
-   
+  
 
 
 
